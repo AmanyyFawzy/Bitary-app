@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="/css/profile-pages.css" />
+    <script src="../../js/edit-profile.js" defer></script>
+  </head>
+
+  <body>
+    <div class="animate__animated animate__fadeIn px-2">
+    <div class="d-flex justify-content-between align-items-center mb-4">
+        <h3 class="section-title text-end m-0">بياناتك الشخصية</h3>
+        <button class="btn btn-sm rounded-pill px-3 fw-bold" id="toggleEditBtn">
+            <i class="fa-solid fa-pen-to-square me-1"></i> تعديل البيانات
+        </button>
+    </div>
+
+    <div class="profile-form">
+        <div class="mb-4 text-end">
+            <label class="form-label small fw-semibold lh-lg">البريد الالكتروني</label>
+            <div id="emailView" class="form-control border text-end">جاري التحميل...</div>
+            <div class="input-group d-none" id="emailEditGroup">
+                <span class="p-3 border-start"><i class="fa-solid fa-chevron-left arrow"></i></span>
+                <input type="email" id="editEmail" class="form-control border-0 bg-white text-end" placeholder="البريد الالكتروني" />
+                <span class="input-group-text bg-white border-0"><i class="fa-regular fa-envelope inp-icon"></i></span>
+            </div>
+        </div>
+
+        <div class="mb-4 text-end">
+            <label class="form-label small fw-semibold lh-lg">رقم الهاتف</label>
+            <div id="phoneView" class="form-control border text-end">جاري التحميل...</div>
+            <div class="input-group d-none" id="phoneEditGroup">
+                <span class="p-3 border-start"><i class="fa-solid fa-chevron-left arrow"></i></span>
+                <input type="text" id="editPhone" class="form-control border-0 bg-white text-end" placeholder="رقم الهاتف" />
+                <span class="input-group-text bg-white border-0"><i class="fa-solid fa-phone inp-icon"></i></span>
+            </div>
+        </div>
+
+        <div id="passwordSectionTrigger" class="d-none text-end mb-3">
+            <button class="btn btn-link text-decoration-none p-0 small fw-bold change-title" id="showPassSection">
+                هل تريد تغيير كلمة المرور؟
+            </button>
+        </div>
+
+        <div id="passwordSection" class="d-none animate__animated animate__fadeIn">
+            <hr class="my-4 opacity-25" />
+            <div class="input-group mb-3">
+                <span class="p-3 border-start cursor-pointer" onclick="togglePassword('old_password', 'iconOld')">
+                    <i class="fa-solid fa-eye-slash arrow" id="iconOld"></i>
+                </span>
+                <input type="password" id="old_password" class="form-control border-0 bg-white text-end" placeholder="كلمة المرور القديمة" />
+                <span class="input-group-text bg-white border-0"><i class="fa-solid fa-lock inp-icon"></i></span>
+            </div>
+            <div class="input-group mb-3">
+                <span class="p-3 border-start cursor-pointer" onclick="togglePassword('new_password', 'iconNew')">
+                    <i class="fa-solid fa-eye-slash arrow" id="iconNew"></i>
+                </span>
+                <input type="password" id="new_password" class="form-control border-0 bg-white text-end" placeholder="كلمة المرور الجديدة" />
+                <span class="input-group-text bg-white border-0"><i class="fa-solid fa-key inp-icon"></i></span>
+            </div>
+            <div class="input-group mb-3">
+                <span class="p-3 border-start cursor-pointer" onclick="togglePassword('new_password_confirmation', 'iconConfirm')">
+                    <i class="fa-solid fa-eye-slash arrow" id="iconConfirm"></i>
+                </span>
+                <input type="password" id="new_password_confirmation" class="form-control border-0 bg-white text-end" placeholder="تأكيد كلمة المرور الجديدة" />
+                <span class="input-group-text bg-white border-0"><i class="fa-solid fa-check-double inp-icon"></i></span>
+            </div>
+        </div>
+
+        <div id="actionButtons" class="d-none mt-4 animate__animated animate__fadeInUp">
+            <button class="btn w-100 py-3 border-0 rounded-4 text-light fw-semibold done" style="background-color: #0d6efd">
+                حفظ التغييرات
+            </button>
+            <button class="btn btn-link w-100 mt-2 text-muted text-decoration-none small border fw-semibold" id="cancelBtn">
+                إلغاء
+            </button>
+        </div>
+    </div>
+</div>
+  </body>
+</html>

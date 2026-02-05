@@ -1,0 +1,27 @@
+
+.logout{
+  width: 350px;
+  height: 350px;
+  display: flex !important;
+  justify-content: center !important;
+  align-items: center !important;
+  position: fixed; 
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+.logout h5{
+    font-family: var(--font-secondary);
+}
+.custom-btn-popup,.close-logout{
+  font-family: var(--font-ui)
+}
+.custom-btn-popup{
+  background-color: #008080;
+}
+.custom-btn-popup:hover{
+  background-color: var(--section-heading-color);
+}
+.close-logout{
+  border: 1px solid #008080 !important;
+}

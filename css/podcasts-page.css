@@ -1,0 +1,197 @@
+body {
+  font-family: var(--font-secondary) !important;
+}
+.text-color {
+  color: var(--primary-color) !important;
+}
+.dark-text {
+  color: var(--text-dark) !important;
+}
+.main-page-title {
+  border-right: 4px solid var(--primary-color);
+  padding-right: 10px;
+}
+html[lang="en"] .main-page-title {
+  border-left: 4px solid var(--primary-color);
+  padding-left: 10px;
+  border-right: none;
+}
+
+.featured-podcast-card {
+  border-radius: 16px;
+  box-shadow:
+    0px 4px 6px -4px rgba(0, 0, 0, 0.1),
+    0px 10px 15px -3px rgba(0, 0, 0, 0.1);
+  /* width: 992px; */
+  height: 380px !important;
+}
+.featured-podcast-card a {
+  transition: all 0.3s !important;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: white;
+  border: 1px solid #eee;
+}
+.featured-podcast-card a:hover {
+  transform: scale(1.1) !important;
+  background-color: #e0e0e0c1;
+}
+.featured-podcast-card .btn-watch {
+  background-color: var(--secondary-color) !important;
+  font-weight: 700 !important;
+  transition: all 0.3s;
+}
+.featured-podcast-card .btn-watch:hover {
+  background-color: var(--primary-color) !important;
+  transform: translateY(-4px);
+}
+/* filter by type */
+.type-filter {
+  border-bottom: 1px solid #e0e0e0;
+}
+/*filter btn*/
+.type-filter-btn {
+  border: none !important;
+  color: var(--paragraph-color) !important;
+  position: relative;
+  padding-bottom: 10px;
+  font-size: 16px !important;
+}
+
+/* btn active */
+.type-filter-btn.active {
+  border: none !important;
+  color: var(--secondary-color) !important;
+  font-weight: 600 !important;
+}
+
+/* line active */
+.type-filter-btn.active::after {
+  content: "";
+  position: absolute;
+  bottom: -1px;
+  left: 0;
+  width: 100%;
+  height: 3px;
+  background-color: var(--secondary-color) !important;
+  border-radius: 2px;
+}
+
+/*filter by categories*/
+.filter-btn {
+  padding: 8px 20px;
+  background-color: var(--text-light) !important;
+  border: none !important;
+  border-radius: 25px;
+  font-weight: 600;
+  color: var(--paragraph-color) !important;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow:
+    0px 1px 2px -1px rgba(0, 0, 0, 0.1),
+    0px 1px 3px 0px rgba(0, 0, 0, 0.1) !important;
+}
+
+.filter-btn:hover {
+  border-color: #1e7a7a;
+  color: #1e7a7a;
+  transform: translateY(-2px);
+}
+
+.filter-btn.active {
+  background-color: var(--secondary-color) !important;
+  color: white !important;
+}
+
+/* card*/
+.episode-card {
+  transition: all 0.3s ease;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.episode-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1) !important;
+}
+
+.play-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.4);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+  cursor: pointer;
+}
+
+.play-overlay:hover {
+  opacity: 1;
+}
+
+/* btn*/
+.btn-episode {
+  background-color: var(--secondary-color) !important;
+  color: white !important;
+  border: none;
+  transition: all 0.8s !important;
+  font-weight: 600 !important;
+}
+
+.btn-episode:hover {
+  background-color: var(--primary-color) !important;
+  transform: translateY(-3px);
+}
+
+/* share btns */
+.share-btns a {
+  transition: transform 0.3s ease;
+  width: 200px;
+  height: 40px;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  font-weight: 700 !important;
+  color: var(--text-light);
+}
+
+.share-btns a:hover {
+  transform: scale(1.1);
+  color: var(--text-light) !important;
+}
+.share-btns .google-btn:hover{
+  color: var(--text-dark) !important;
+}
+.spotify-podcast {
+  background-color: var(--spotify-btn) !important;
+}
+.youtube-podcast {
+  background-color: var(--youtube-btn) !important;
+}
+
+/* SMALL & MEDIUM SCREENS */
+@media (max-width: 1199.98px) {
+  .filter-row {
+    display: flex;
+    flex-wrap: nowrap;
+    gap: 0.75rem;
+    overflow-x: auto;
+    overflow-y: hidden;
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+    padding-bottom: 0.5rem;
+    margin-bottom: 0.5rem;
+    width: 100%;
+    box-sizing: border-box;
+  }
+
+  .filter-item {
+    flex-shrink: 0; /* prevent btn to shrink*/
+  }
+}

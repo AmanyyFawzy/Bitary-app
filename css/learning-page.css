@@ -1,0 +1,135 @@
+body {
+  font-family: var(--font-secondary);
+}
+
+/* course card*/
+.course-card {
+  border: none;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0px 4px 6px -4px rgba(0, 0, 0, 0.01),
+              0px 10px 15px -3px;
+  transition: transform 0.3s ease;
+  background: #fff;
+  height: 100%;
+  transition: all .5s;
+}
+
+.course-card:hover {
+  transform: translateY(-10px);
+}
+
+.course-img-wrapper img {
+  border-top-left-radius: 15px !important;
+  border-top-right-radius: 15px !important;
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+}
+.badge-category {
+  position: absolute;
+  top: 10px !important;
+  left: 10px !important;
+  background: var(--secondary-color) !important;
+}
+.info-text h5{
+    font-size:1rem;
+}
+.instructor-img img{
+  width:55px;
+  height: 55px;
+  border-radius: 50%;
+}
+
+.btn-watch {
+  background-color: var(--main-green);
+  color: white;
+  border-radius: 10px;
+  padding: 10px;
+  width: 100%;
+  font-weight: bold;
+  border: none;
+  margin-top: auto !important;
+}
+
+.badge-category {
+  color: white;
+  padding: 4px 12px;
+  border-radius: 8px;
+  font-size: 11px;
+  z-index: 2;
+}
+
+.btn-watch {
+  background:var(--secondary-color);
+  color: white;
+  border-radius: 12px;
+  border: none;
+  transition: 0.3s;
+}
+
+.btn-watch:hover {
+  background:var(--section-heading-color);
+  color: white;
+}
+
+.text-color,.btn-filter,.course-main-tabs .nav-link {
+  color: var(--primary-color) !important;
+}
+
+.faq-section .accordion-button {
+  background-color: #ffffff;
+  color: var(--text-dark) !important;
+  padding: 1.2rem;
+  transition: all 0.3s ease;
+  font-weight: 500 !important;
+}
+
+/* open ques */
+.faq-section .accordion-button:not(.collapsed) {
+  background-color: #f8fdfd;
+  color: var(--input-placeholder) !important;
+  box-shadow: none;
+}
+
+/* arrow icon*/
+.faq-section .accordion-button::after {
+  margin-right: auto;
+  margin-left: 0;
+}
+
+.faq-section .accordion-item {
+  border: 1px solid var(--secondary-border) !important;
+  overflow: hidden;
+}
+.faq-section .accordion-body {
+  background-color: #fff;
+  line-height: 1.8;
+  font-size: 0.95rem;
+  font-weight: 500;
+  color: var(--primary-color) !important;
+}
+/* Tabs & Filter*/
+.course-main-tabs .nav-link {
+  border: none !important;
+  font-weight: 500;
+  font-family: var(--font-secondary);
+  padding: 10px 30px;
+}
+.course-main-tabs{
+  border: none !important;
+  border-bottom: 0.8px solid var(--secondary-border) !important;
+}
+.course-main-tabs .nav-link.active,.btn-filter.active {
+  border: none !important;
+  border-bottom: 3px solid var(--paragraph-color) !important;
+  color: var(--paragraph-color) !important;
+  font-weight: 600;
+}
+.btn-filter {
+  padding: 5px 22px;
+  border: none !important;
+}
+
+
+

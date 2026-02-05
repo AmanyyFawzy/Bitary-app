@@ -1,0 +1,231 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Create Account - Bitary</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cairo:wght@200..1000&family=Noto+Sans+Arabic:wght@100..900&family=Tajawal:wght@200;300;400;500;700;800;900&display=swap"
+      rel="stylesheet" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" />
+    <link rel="stylesheet" href="../../css/main.css" />
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="../../js/get-all-cities.js" defer></script>
+    <script src="../../js/toggle-password.js" defer></script>
+    <script src="../../js/register.js" defer></script>
+    <script src="https://cdn.jsdelivr.net/npm/toastify-js"></script>
+    <script src="/js/utils/toast.js" defer></script>
+  </head>
+
+  <body
+    class="auth-page bg-light d-flex align-items-center justify-content-center py-5">
+    <div
+      class="auth-card bg-white p-5 shadow-sm rounded-4 w-100"
+      >
+      <h2 class="auth-title mb-2">أنشئ حسابك</h2>
+      <p class="auth-subtitle mb-4 fs-6 fw-medium">فتح كافة الميزات!</p>
+
+      <form id="registerForm">
+        <!--name user inputs-->
+        <div class="row">
+          <!--first name-->
+          <div class="col-md-6 mb-3">
+            <label class="form-label auth-label">الاسم الأول</label>
+            <div class="input-group">
+              <span class="input-group-text bg-transparent border-0"
+                ><i class="fa-regular fa-user text-muted"></i
+              ></span>
+              <input
+                type="text"
+                class="form-control border-0 ps-0 shadow-none"
+                placeholder="John"
+                id="firstName"
+                required />
+            </div>
+          </div>
+          <!--family name-->
+          <div class="col-md-6 mb-3">
+            <label class="form-label auth-label">اسم العائلة</label>
+            <div class="input-group">
+              <span class="input-group-text bg-transparent border-0"
+                ><i class="fa-solid fa-users text-muted"></i
+              ></span>
+              <input
+                type="text"
+                class="form-control border-0 ps-0 shadow-none"
+                placeholder="Carter"
+                id="familyName"
+                required />
+            </div>
+          </div>
+        </div>
+
+        <!--Age input-->
+        <div class="mb-3">
+          <label class="form-label auth-label">العمر</label>
+          <div class="input-group">
+            <span class="input-group-text bg-transparent border-0"
+              ><i class="fa-solid fa-cake-candles text-muted"></i
+            ></span>
+            <input
+              type="number"
+              class="form-control border-0 ps-0 shadow-none"
+              placeholder="25"
+              id="age"
+              required />
+          </div>
+        </div>
+
+        <!--Gender input-->
+        <div class="mb-3">
+          <label class="form-label auth-label">جنس</label>
+
+          <div class="d-flex gap-3 pt-2">
+            <div class="form-check">
+              <input
+                class="form-check-input"
+                type="radio"
+                name="gender"
+                id="male"
+                value="male"
+                checked />
+              <label class="form-check-label" for="male"> ذكر </label>
+            </div>
+
+            <div class="form-check">
+              <input
+                class="form-check-input"
+                type="radio"
+                name="gender"
+                id="female"
+                value="female" />
+              <label class="form-check-label" for="female"> انثي </label>
+            </div>
+          </div>
+        </div>
+
+        <!--City Input-->
+        <div class="mb-3">
+          <label class="form-label auth-label">المدينة</label>
+          <div class="input-group">
+            <span class="input-group-text bg-transparent border-0">
+              <i class="fa-solid fa-city text-muted"></i>
+            </span>
+            <select
+              id="citySelect"
+              class="form-select border-0 ps-0 shadow-none"
+              required>
+              <option value="" selected disabled class="disabledSelecte">اختر مدينتك</option>
+            </select>
+          </div>
+        </div>
+
+        <!--Address Input-->
+        <div class="mb-3">
+          <label class="form-label auth-label">العنوان</label>
+          <div class="input-group">
+            <span class="input-group-text bg-transparent border-0"
+              ><i class="fa-solid fa-location-dot text-muted"></i
+            ></span>
+            <input
+              type="text"
+              class="form-control border-0 ps-0 shadow-none"
+              placeholder="New York, USA" id="address"/>
+          </div>
+        </div>
+
+        <!--Email Input-->
+        <div class="mb-3">
+          <label class="form-label auth-label">البريد الإلكتروني</label>
+          <div class="input-group">
+            <span class="input-group-text bg-transparent border-0"
+              ><i class="fa-regular fa-envelope text-muted"></i
+            ></span>
+            <input
+              type="email"
+              class="form-control border-0 ps-0 shadow-none"
+              placeholder="johncarter@example.com"
+              required id="email"/>
+          </div>
+        </div>
+
+        <!--Phone Input-->
+        <div class="mb-3">
+          <label class="form-label auth-label">رقم الهاتف</label>
+          <div class="input-group">
+            <span class="input-group-text bg-transparent border-0"
+              ><i class="fa-solid fa-phone text-muted"></i
+            ></span>
+            <input
+              type="tel"
+              class="form-control border-0 ps-0 shadow-none"
+              placeholder="01*********"
+              required id="phone"/>
+          </div>
+        </div>
+
+        <!--Password Input-->
+        <div class="mb-3">
+          <label class="form-label auth-label">كلمة المرور</label>
+          <div class="input-group">
+            <span class="input-group-text bg-transparent border-0"
+              ><i class="fa-solid fa-lock text-muted"></i
+            ></span>
+            <input
+              type="password"
+              id="newPass"
+              class="form-control border-0 border-0 ps-0 shadow-none"
+              placeholder="••••••••"
+              required />
+            <span
+              class="input-group-text bg-transparent border-0 cursor-pointer"
+              onclick="togglePassword('newPass', 'icon1')">
+              <i class="fa-regular fa-eye text-muted" id="icon1"></i>
+            </span>
+          </div>
+        </div>
+
+        <!--Confirm Password Input-->
+        <div class="mb-4">
+          <label class="form-label auth-label">تأكيد كلمة المرور</label>
+          <div class="input-group">
+            <span class="input-group-text bg-transparent border-0"
+              ><i class="fa-solid fa-lock text-muted"></i
+            ></span>
+            <input
+              type="password"
+              id="confirmPass"
+              class="form-control border-0 border-0 ps-0 shadow-none"
+              placeholder="••••••••"
+              required />
+            <span
+              class="input-group-text bg-transparent border-0 cursor-pointer"
+              onclick="togglePassword('confirmPass', 'icon2')">
+              <i class="fa-regular fa-eye text-muted" id="icon2"></i>
+            </span>
+          </div>
+        </div>
+
+        <button
+          type="submit"
+          class="btn text-light w-100 py-2 fw-bold btn-auth-primary mb-3">
+          إنشاء حساب
+        </button>
+      </form>
+
+      <p class="text-center text-muted fw-medium">
+        هل لديك حساب بالفعل؟
+        <a
+          href="login.html"
+          class="auth-link fw-semibold ms-1 text-decoration-none"
+          >تسجيل الدخول الآن</a
+        >
+      </p>
+    </div>
+  </body>
+</html>

@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <title>News Details</title>
+    <link rel="stylesheet" href="/css/news-page.css">
+  </head>
+  <body class="bg-light">
+    <div class="container mt-5">
+      <button
+        class="btn btn-sm border mb-3 rounded-pill fw-medium primary-style ps-3 fs-6"
+        onclick="route('news-page.html')">
+        <i class="fas fa-chevron-right ms-1"></i> العودة للأخبار
+      </button>
+
+      <div class="row justify-content-center">
+        <div class="col-11 col-lg-12" id="news-details-container">
+          <div class="text-center py-5">
+            <div class="spinner-border text-color" role="status"></div>
+            <p class="mt-2 text-color">جاري تحميل تفاصيل الخبر...</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </body>
+</html>

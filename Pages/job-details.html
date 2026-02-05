@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Job Details</title>
+    <script src="/js/job-details.js" defer></script>
+    <script src="/js/utils/toast.js" defer></script>
+    <link rel="stylesheet" href="/css/jobs-details.css" />
+  </head>
+  <body>
+    <div class="container py-5 details-jobs">
+      <button
+        class="btn btn-sm border mb-3 rounded-pill fw-medium go-back fs-6"
+        onclick="route('jobs-page.html')">
+        <i class="fas fa-chevron-right ms-1"></i> العودة للوظائف
+      </button>
+      <div class="card border-0 p-4 mb-4">
+        <div class="d-flex justify-content-between align-items-start mb-1">
+          <div class="d-flex align-items-center">
+            <div class="ms-3">
+              <h4 id="job-title" class="fw-bold mb-2 text-dark"></h4>
+              <div class="mt-3 small text-color">
+                <!--location-->
+                <span class="mx-2"
+                  ><i class="fas fa-map-marker-alt ms-1"></i>
+                  <span id="job-location"></span
+                ></span>
+                <!--job type-->
+                <span class="mx-2"
+                  ><i class="fas fa-briefcase ms-1"></i>
+                  <span id="job-type"></span>
+                </span>
+                <!--time published-->
+                <span>
+                  <i class="fa-regular fa-clock ms-1"></i>
+                  <span id="job-date" class="fw-base"></span
+                ></span>
+              </div>
+            </div>
+          </div>
+          <div class="text-end">
+            <img id="job-img" src="" />
+          </div>
+        </div>
+
+        <div class="job-content">
+          <h6 class="fw-bold text-dark mb-2">تفاصيل الوظيفة</h6>
+          <p id="job-description" class="fw-medium mb-4 lh-lg"></p>
+
+          <h6 class="fw-bold text-dark mb-2">المسؤوليات الرئيسية:</h6>
+          <ul
+            id="job-responsibilities"
+            class="fw-medium mb-4 lh-lg custom-list"></ul>
+
+          <h6 class="fw-bold text-dark mb-2">المؤهلات:</h6>
+          <ul
+            id="job-qualifications"
+            class="fw-medium mb-4 lh-lg custom-list"></ul>
+        </div>
+      </div>
+      <div class="card border-0 p-4 my-5">
+        <h5 class="fw-semibold mb-5 text-dark text-center">قدم الآن</h5>
+        <form id="job-apply-form">
+          <div class="row g-3">
+            <div class="col-md-6">
+              <label class="form-label">الاسم الكامل <span>*</span></label>
+              <input type="text" class="form-control" name="full_name" required />
+            </div>
+
+            <div class="col-md-6">
+              <label class="form-label">رقم الهاتف <span>*</span></label>
+              <input type="tel" class="form-control" name="phone" required />
+            </div>
+
+            <div class="col-12">
+              <label class="form-label">البريد الإلكتروني <span>*</span></label>
+              <input type="email" class="form-control" name="email" required />
+            </div>
+
+            <div class="col-12">
+              <label class="form-label">الموقع الحالي <span>*</span></label>
+              <input
+                type="text"
+                class="form-control"
+                name="current_location"
+                required />
+            </div>
+
+            <div class="col-12">
+              <label class="form-label">السيرة الذاتية (CV) <span>*</span></label>
+              <input type="file" class="form-control fw-semibold text-color" name="cv_file" required />
+            </div>
+
+            <div class="col-12">
+              <label class="form-label">رسالة التغطية (اختياري)</label>
+              <textarea
+                class="form-control"
+                rows="3"
+                name="cover_letter"></textarea>
+            </div>
+
+            <div class="col-12">
+              <label class="form-label">معلومات إضافية (اختياري)</label>
+              <textarea class="form-control" rows="3" name="extra_info"></textarea>
+            </div>
+
+            <div class="col-12 text-center fw-semibold text-light submit-container rounded-3">
+              <button type="submit" class="btn px-5 py-2 fw-semibold text-light" style="font-family:Noto Sans Arabic,sans-serif">
+                إرسال الطلب
+              </button>
+            </div>
+          </div>
+        </form>
+      </div>
+    </div>
+  </body>
+</html>

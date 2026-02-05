@@ -1,0 +1,97 @@
+.go-back{
+  border: 1px solid var(--primary-color) !important;
+  color: var(--primary-color) !important;
+}
+/* Container Animation */
+.message-wrapper {
+    animation: slideUp 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+    font-family: var(--font-primary);
+}
+
+@keyframes slideUp {
+    from { opacity: 0; transform: translateY(30px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* Main Card Design */
+.single-msg-card {
+    background: var(--text-light);
+    border: 1px solid var(--secondary-border);
+    border-radius: 24px;
+    overflow: hidden;
+    box-shadow: 0 15px 35px rgba(111, 165, 158, 0.1);
+}
+
+/* Header Section */
+.msg-header-gradient {
+    background: linear-gradient(135deg, var(--secondary-color), var(--primary-color));
+    padding: 30px;
+    color: var(--text-light);
+    position: relative;
+}
+
+/* Content Body */
+.msg-body {
+    padding: 35px;
+    background-color: var(--bg-section);
+}
+
+.data-row {
+    margin-bottom: 25px;
+    display: flex;
+    flex-direction: column;
+}
+
+.label-text {
+    color: var(--paragraph-color);
+    font-size: 0.9rem;
+    margin-bottom: 8px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.value-text {
+    color: var(--text-dark);
+    font-weight: 600;
+    font-size: 1.1rem;
+}
+
+/* Message Bubble */
+.content-bubble {
+    background: var(--text-light);
+    border: 1px solid var(--secondary-border);
+    padding: 20px;
+    border-radius: 18px 0 18px 18px;
+    color: var(--text-dark);
+    line-height: 1.8;
+    position: relative;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.02);
+}
+
+/* Admin Response Section */
+.admin-response-box {
+    margin-top: 30px;
+    padding: 25px;
+    border-radius: 20px;
+    background: var(--button-opened-bg);
+    border-right: 5px solid var(--secondary-color);
+}
+
+.admin-placeholder {
+    padding: 20px;
+    border: 2px dashed var(--primary-border);
+    border-radius: 15px;
+    text-align: center;
+    color: var(--description-paragraph);
+    background: var(--button-muted-color);
+}
+
+.meta-footer {
+    border-top: 1px solid var(--secondary-border);
+    padding: 20px 35px;
+    background: var(--text-light);
+    display: flex;
+    justify-content:flex-end;
+    align-items: center;
+}

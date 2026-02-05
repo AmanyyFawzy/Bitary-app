@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="../css/sidebar.css" />
+    <script src="/js/modules/profile.js" defer></script>
+  </head>
+  
+  <body>
+    <div class="container mt-5">
+      <div class="row">
+        <div class="col-md-4 mb-4 sidebar-container">
+          <div class="sidebar p-3">
+            <div
+              class="user-card d-flex align-items-center justify-content-between bg-white p-2 py-3 mb-4"
+              style="border-radius: 12px">
+              <div class="d-flex align-items-center w-100">
+                <img
+                  id="userAvatar"
+                  src=""
+                  class="rounded-circle ms-3"
+                  width="45"
+                  height="45"
+                  alt="user" />
+                <div class="text-end hello-messg">
+                  <h6 id="userNameDisplay" class="mb-1 fw-medium"></h6>
+                  <p class="mb-0">راجع تفاصيل حسابك وتحديثات الطلبات هنا</p>
+                </div>
+              </div>
+            </div>
+
+            <nav class="nav flex-column">
+              <a
+                href="javascript:void(0)"
+                onclick="loadProfileTab('edit-info.html', this);toggleSidebar()"
+                class="nav-link active">
+                <div class="d-flex align-items-center">
+                  <i class="fa-regular fa-user ms-3 icon-box"></i>
+                  <span>تعديل بياناتك الشخصيه</span>
+                </div>
+                <i class="fa-solid fa-chevron-left arrow-icon"></i>
+              </a>
+              <a
+                href="javascript:void(0)"
+                onclick="loadProfileTab('contact-us.html', this);toggleSidebar();"
+                class="nav-link">
+                <div class="d-flex align-items-center">
+                  <i class="fa-regular fa-comment-dots ms-3 icon-box"></i>
+                  <span>تواصل معنا</span>
+                </div>
+                <i class="fa-solid fa-chevron-left arrow-icon"></i>
+              </a>
+
+              <a
+                href="javascript:void(0)"
+                class="nav-link"
+                onclick="loadProfileTab('terms-conditions.html', this);toggleSidebar();">
+                <div class="d-flex align-items-center">
+                  <i class="fa-regular fa-circle-question ms-3 icon-box"></i>
+                  <span>الشروط و الاحكام</span>
+                </div>
+                <i class="fa-solid fa-chevron-left arrow-icon"></i>
+              </a>
+
+              <a
+                href="javascript:void(0)"
+                onclick="loadProfileTab('privacy.html', this);toggleSidebar();"
+                class="nav-link">
+                <div class="d-flex align-items-center">
+                  <i class="fa-solid fa-lock ms-3 icon-box"></i>
+                  <span>السياسه و الخصوصيه</span>
+                </div>
+                <i class="fa-solid fa-chevron-left arrow-icon"></i>
+              </a>
+
+              <a
+                href="#"
+                class="nav-link logout-btn mt-2"
+                onclick="openModal('logout-modal.html');toggleSidebar();">
+                <div class="d-flex align-items-center">
+                  <i
+                    class="fa-solid fa-arrow-right-from-bracket ms-3 icon-box"></i>
+                  <span>تسجيل خروج</span>
+                </div>
+                <i class="fa-solid fa-chevron-left arrow-icon"></i>
+              </a>
+            </nav>
+          </div>
+        </div>
+
+        <div class="col-md-8 p-5" id="profile-dynamic-content"></div>
+      </div>
+    </div>
+    <!-- Mobile Menu Button -->
+    <button class="mobile-menu-btn d-lg-none" onclick="toggleSidebar()">
+      <i class="fa-solid fa-bars"></i>
+    </button>
+
+    <!-- Overlay -->
+    <div class="sidebar-overlay d-lg-none" onclick="toggleSidebar()"></div>
+
+  </body>
+</html>

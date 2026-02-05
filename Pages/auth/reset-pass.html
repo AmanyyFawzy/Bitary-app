@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="eng" dir="ltr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Reset Password Page</title>
+    <!--bootstrap-->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet" />
+
+    <!--font family-->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cairo:wght@200..1000&family=Noto+Sans+Arabic:wght@100..900&family=Tajawal:wght@200;300;400;500;700;800;900&display=swap"
+      rel="stylesheet" />
+
+    <!--font awesome-->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" />
+
+    <!--main css-->
+    <link rel="stylesheet" href="../../css/main.css" />
+    <script src="/js/toggle-password.js"></script>
+    <script src="/js/reset-pass.js" defer></script>
+
+    <!--bootstrap js-->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+  </head>
+  <body
+    class="auth-page bg-light d-flex align-items-center justify-content-center vh-100">
+    <div class="auth-card bg-white p-5 shadow-sm rounded-4">
+      <h2 class="auth-title mb-2">أدخل كلمة المرور الجديدة</h2>
+      <p class="auth-subtitle mb-4">
+        هذه هي الخطوة الأخيرة في استعادة كلمة مرورك.
+      </p>
+
+      <form id="resetPasswordForm">
+        <!--input password-->
+        <div class="mb-3">
+          <label class="form-label auth-label">كلمة المرور الجديدة</label>
+          <div class="input-group">
+            <span class="input-group-text bg-transparent border-start-0">
+              <i class="fa-solid fa-lock text-muted"></i>
+            </span>
+            <input
+              type="password"
+              id="newPass"
+              class="form-control border-start-0 border-end-0 ps-0 shadow-none"
+              placeholder="••••••••"
+              required />
+            <span
+              class="input-group-text bg-transparent border-start-0 cursor-pointer"
+              onclick="togglePassword('newPass', 'icon1')">
+              <i class="fa-regular fa-eye text-muted" id="icon1"></i>
+            </span>
+          </div>
+        </div>
+
+        <!--confirm password-->
+        <div class="mb-3">
+          <label class="form-label auth-label">تأكيد كلمة المرور</label>
+          <div class="input-group">
+            <span class="input-group-text bg-transparent border-start-0">
+              <i class="fa-solid fa-lock text-muted"></i>
+            </span>
+            <input
+              type="password"
+              id="confirmPass"
+              class="form-control border-start-0 border-end-0 ps-0 shadow-none"
+              placeholder="••••••••"
+              required />
+            <span
+              class="input-group-text bg-transparent border-start-0 cursor-pointer"
+              onclick="togglePassword('confirmPass', 'icon2')">
+              <i class="fa-regular fa-eye text-muted" id="icon2"></i>
+            </span>
+          </div>
+        </div>
+
+        <button
+          type="submit"
+          id="submitBtn"
+          class="btn text-light w-100 py-2 fw-bold btn-auth-primary mt-3">
+          تأكيد
+        </button>
+      </form>
+    </div>
+  </body>
+</html>

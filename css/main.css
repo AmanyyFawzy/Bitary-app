@@ -1,0 +1,105 @@
+@import url("./variables.css");
+@import url("./footer.css");
+@import url("./auth.css");
+@import url("/css/dashboard-page.css");
+
+body {
+  overflow-x: hidden !important;
+}
+h3 {
+  color: var(--primary-color) !important;
+  font-family: var(--font-secondary);
+}
+p {
+  color: var(--description-paragraph) !important;
+  font-family: var(--font-secondary) !important;
+}
+button {
+  font-family: var(--font-ui) !important;
+}
+/* Horizontal Scroll */
+.horizontal-scroll-container {
+  overflow-x: auto;
+  overflow-y: hidden;
+  scrollbar-width: none; /* Firefox */
+  -ms-overflow-style: none; /* IE 10+ */
+  -webkit-overflow-scrolling: touch; /* iOS */
+}
+
+.horizontal-scroll-container::-webkit-scrollbar {
+  display: none; /* Chrome, Safari, Opera */
+}
+
+.horizontal-scroll-container .row {
+  display: flex;
+  flex-wrap: nowrap !important;
+}
+
+/* Large screens (>=1200px) */
+@media (min-width: 1200px) {
+  .horizontal-scroll-container {
+    overflow-x: hidden;
+  }
+  .horizontal-scroll-container::-webkit-scrollbar {
+    display: block;
+    height: 0px;
+  }
+  .horizontal-scroll-container .row {
+    flex-wrap: wrap !important;
+  }
+  .scroll-row {
+    justify-content: center !important;
+  }
+}
+
+/* Medium screens (<1200px) */
+@media (max-width: 1199.98px) {
+  .horizontal-scroll-container {
+    padding-left: 5px;
+    padding-right: 5px;
+  }
+
+  /* Animal cards */
+  .horizontal-scroll-container #animalTypesContainer .col-auto {
+    flex: 0 0 auto;
+    width: 200px;
+    margin-right: 5px;
+  }
+
+  /* Product cards */
+  .horizontal-scroll-container #storeCategoriesContainer .col-auto {
+    flex: 0 0 auto;
+    width: 220px;
+    margin-right: 5px;
+  }
+}
+
+/* small */
+@media (max-width: 576px) {
+  #main-content,
+  .container {
+    padding-right: 5px !important;
+    padding-left: 5px !important;
+  }
+  .row {
+    margin-right: 0;
+    margin-left: 0;
+  }
+}
+
+/* tablets*/
+@media (max-width: 767.98px) {
+  .section-title {
+    padding-right: 10px;
+    padding-left: 10px;
+  }
+}
+
+.custom-toast {
+  position: fixed !important;
+  top: 20px !important;
+  right: 20px !important;
+  left: auto !important;
+  z-index: 99999 !important;
+  color: #ffff !important;
+}

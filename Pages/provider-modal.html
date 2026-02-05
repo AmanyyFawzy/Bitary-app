@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="/css/provider-modal.css" />
+  </head>
+  <body>
+    <div class="modal fade" id="dynamicModal" tabindex="-1" aria-hidden="true">
+      <div class="modal-dialog modal-lg modal-dialog-centered">
+        <div class="modal-content border-0 shadow-lg">
+          <div class="modal-header bg-teal text-white">
+            <h5 class="modal-title fw-bold text-light">انضم كمزود خدمة لدى بيطري</h5>
+            <button
+              type="button"
+              class="btn-close btn-close-white"
+              data-bs-dismiss="modal"></button>
+          </div>
+          <div class="modal-body p-4">
+            <form id="providerRequestForm" novalidate>
+              <div class="row g-3">
+                <div class="col-md-6">
+                  <label class="form-label">اسم المؤسسة / الطبيب</label>
+                  <input
+                    type="text"
+                    name="entity_name"
+                    class="form-control"
+                    placeholder="أدخل الاسم بالكامل"
+                    required />
+                  <span
+                    class="error-text text-danger"
+                    style="display: none; font-size: 12px"
+                    >هذا الحقل مطلوب</span
+                  >
+                </div>
+
+                <div class="col-md-6">
+                  <label class="form-label">البريد الإلكتروني</label>
+                  <input
+                    type="email"
+                    name="email"
+                    class="form-control"
+                    placeholder="example@mail.com"
+                    required />
+                  <span
+                    class="error-text text-danger"
+                    style="display: none; font-size: 12px"
+                    >يرجى إدخال بريد صحيح</span
+                  >
+                </div>
+
+                <div class="col-md-6">
+                  <label class="form-label">رقم الهاتف</label>
+                  <input
+                    type="tel"
+                    name="phone"
+                    class="form-control"
+                    placeholder="01xxxxxxxxx"
+                    required />
+                  <span
+                    class="error-text text-danger"
+                    style="display: none; font-size: 12px"
+                    >رقم الهاتف مطلوب</span
+                  >
+                </div>
+
+                <div class="col-md-6">
+                  <label class="form-label">العنوان</label>
+                  <input
+                    type="text"
+                    name="address"
+                    class="form-control"
+                    placeholder="ادخل عنوانك هنا"
+                    required />
+                  <span
+                    class="error-text text-danger"
+                    style="display: none; font-size: 12px"
+                    >العنوان مطلوب</span
+                  >
+                </div>
+
+                <div class="col-md-12 text-center">
+                  <label class="btn btn-outline-secondary w-100 py-2 mb-2">
+                    <i class="fas fa-image me-2"></i> اضف صوره
+                    <input
+                      type="file"
+                      name="additional_image"
+                      hidden
+                      accept="image/*"
+                      class="preview-input" />
+                  </label>
+                  <img
+                    src=""
+                    class="img-preview img-thumbnail d-none"
+                    style="max-height: 100px" />
+                </div>
+
+                <div class="col-md-6">
+                  <label class="form-label">نوع مزود الخدمة</label>
+                  <select name="provider_type" class="form-select" required>
+                    <option value="" selected disabled>اختر النوع...</option>
+                    <option value="doctor">طبيب بيطري</option>
+                    <option value="clinic">عيادة بيطرية</option>
+                    <option value="company">شركة</option>
+                    <option value="pharmacy">صيدلية</option>
+                  </select>
+                  <span
+                    class="error-text text-danger"
+                    style="display: none; font-size: 12px"
+                    >يرجى اختيار النوع</span
+                  >
+                </div>
+
+                <hr class="my-4" />
+                <h6 class="fw-bold text-teal mb-3">المرفقات والصور</h6>
+
+                <div class="col-md-4 text-center">
+                  <label class="btn btn-outline-secondary w-100 py-2 mb-2">
+                    <i class="fas fa-id-card me-2"></i> صورة البطاقة
+                    <input
+                      type="file"
+                      name="id_card"
+                      hidden
+                      accept="image/*"
+                      class="preview-input" />
+                  </label>
+                  <img
+                    src=""
+                    class="img-preview img-thumbnail d-none"
+                    style="max-height: 100px" />
+                </div>
+
+                <div class="col-md-4 text-center">
+                  <label class="btn btn-outline-secondary w-100 py-2 mb-2">
+                    <i class="fas fa-file-contract me-2"></i> الرخصة المهنية
+                    <input
+                      type="file"
+                      name="license"
+                      hidden
+                      accept="image/*"
+                      class="preview-input" />
+                  </label>
+                  <img
+                    src=""
+                    class="img-preview img-thumbnail d-none"
+                    style="max-height: 100px" />
+                </div>
+
+                <div class="col-md-4 text-center">
+                  <label class="btn btn-outline-secondary w-100 py-2 mb-2">
+                    <i class="fas fa-image me-2"></i> شعار المؤسسة
+                    <input
+                      type="file"
+                      name="logo"
+                      hidden
+                      accept="image/*"
+                      class="preview-input" />
+                  </label>
+                  <img
+                    src=""
+                    class="img-preview img-thumbnail d-none"
+                    style="max-height: 100px" />
+                </div>
+              </div>
+
+              <div class="text-center mt-4">
+                <button
+                  type="submit"
+                  class="btn btn-teal text-white px-5 py-2 fw-bold rounded shadow-sm">
+                  إرسال الطلب الآن
+                </button>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>

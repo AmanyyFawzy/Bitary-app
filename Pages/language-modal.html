@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="../css/lang-popup.css" />
+  </head>
+  <body>
+    <div class="modal fade" id="dynamicModal" tabindex="-1" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-centered modal-sm">
+        <div class="modal-content lang-modal">
+          <div class="modal-header border-0">
+            <h6 class="modal-title fw-bold fs-5">اللغة</h6>
+            <button
+              type="button"
+              class="btn-close"
+              data-bs-dismiss="modal"></button>
+          </div>
+
+          <div class="modal-body">
+            <label class="lang-option fs-6 fw-medium text-dark">
+              <input
+                type="radio"
+                name="lang"
+                value="ar"
+                id="lang-ar"
+                class="ms-3" />
+              <span>العربية</span>
+            </label>
+
+            <label class="lang-option fs-6 fw-medium text-dark">
+              <input
+                type="radio"
+                name="lang"
+                value="en"
+                id="lang-en"
+                class="ms-3" />
+              <span>الإنجليزية</span>
+            </label>
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>

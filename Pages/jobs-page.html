@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Jobs Page</title>
+    <link rel="stylesheet" href="/css/jobs.css" />
+  </head>
+  <body>
+    <div class="container py-5">
+      <div class="top-section p-3">
+        <div class="text-center my-4">
+          <h2 class="fw-medium text-dark">الوظائف المطلوبة مؤخراً</h2>
+        </div>
+        <div id="featured-jobs" class="row mb-5"></div>
+      </div>
+
+      <div class="text-center my-4">
+        <h3 class="fw-medium text-dark mt-5">جميع الوظائف</h3>
+      </div>
+
+      <!--filters-->
+      <div class="filters-container">
+  <div class="filter-bar bg-white p-3 rounded-4 shadow-sm mb-5">
+    <!-- الحالية: row g-3 align-items-end -->
+    <div class="filter-row">
+      <!-- جميع عناصر الفلتر كما هي -->
+      <div class="filter-item">
+        <label for="filter-location" class="form-label small fw-bold text-muted mb-1">الموقع</label>
+        <select id="filter-location" class="form-select border-0 bg-light rounded-3">
+          <option value="">الكل</option>
+        </select>
+      </div>
+
+      <div class="filter-item">
+        <label for="filter-specialty" class="form-label small fw-bold text-muted mb-1">التخصص</label>
+        <select id="filter-specialty" class="form-select border-0 bg-light rounded-3">
+          <option value="">الكل</option>
+        </select>
+      </div>
+
+      <div class="filter-item">
+        <label for="filter-type" class="form-label small fw-bold text-muted mb-1">نوع الوظيفة</label>
+        <select id="filter-type" class="form-select border-0 bg-light rounded-3">
+          <option value="">الكل</option>
+          <option value="full_time">دوام كامل</option>
+          <option value="part_time">دوام جزئي</option>
+        </select>
+      </div>
+
+      <div class="filter-item">
+        <label for="filter-date" class="form-label small fw-bold text-muted mb-1">تاريخ النشر</label>
+        <select id="filter-date" class="form-select border-0 bg-light rounded-3">
+          <option value="">الكل</option>
+          <option value="today">اليوم</option>
+          <option value="3days">آخر 3 أيام</option>
+          <option value="week">آخر أسبوع</option>
+          <option value="month">آخر شهر</option>
+        </select>
+      </div>
+
+      <div class="filter-item">
+        <button onclick="applyJobsFilter()" class="btn w-100 text-light shadow-sm py-2 filter-button">
+          تصفية
+        </button>
+      </div>
+    </div>
+  </div>
+</div>
+
+      <div id="jobs-list" class="row"></div>
+
+      <!--subscribe sec-->
+      <div class="newsletter-section text-center py-5 mt-5">
+        <h3 class="fw-bold mb-3 text-dark">لا تفوت فرصة!</h3>
+        <p class="text-color fw-medium mb-4">
+          اشترك في تنبيهات الوظائف لدينا واحصل على أحدث الفرص مباشرة في بريدك
+          الإلكتروني.
+        </p>
+        <div
+          class="d-flex justify-content-center gap-2 max-width-500 mx-auto search-container">
+          <input
+            type="email"
+            class="form-control"
+            placeholder="أدخل بريدك الإلكتروني" />
+          <button class="btn text-light px-4">اشترك</button>
+        </div>
+      </div>
+    </div>
+    <script src="/js/job-page.js" defer></script>
+  </body>
+</html>

@@ -1,0 +1,126 @@
+/* Modal Base*/
+#dynamicModal .modal-content {
+  border-radius: 20px;
+  overflow: hidden;
+  font-family: var(--font-ui);
+  background-color: #fff;
+}
+
+/*  Modal Header */
+#dynamicModal .modal-header {
+  background: linear-gradient(
+    135deg,
+    var(--secondary-color),
+    var(--primary-color)
+  );
+  border-bottom: none;
+  padding: 1.2rem 1.5rem;
+}
+
+#dynamicModal .modal-title {
+  font-family: var(--font-primary);
+  font-size: 1.3rem;
+}
+
+/* Modal Body */
+#dynamicModal .modal-body {
+  background-color: var(--bg-section);
+}
+
+/* Labels */
+#dynamicModal .form-label {
+  font-weight: 600;
+  font-size: 0.9rem;
+  color: var(--section-heading-color);
+}
+
+/* Inputs & Select */
+#dynamicModal .form-control,
+#dynamicModal .form-select {
+  border-radius: 10px;
+  padding: 10px 12px;
+  border: 1px solid var(--secondary-border);
+  font-size: 0.9rem;
+  transition: all 0.3s ease;
+}
+
+#dynamicModal .form-control::placeholder {
+  color: var(--input-placeholder);
+  font-size: 0.85rem;
+}
+
+#dynamicModal .form-control:focus,
+#dynamicModal .form-select:focus {
+  border-color: var(--active-border);
+  box-shadow: 0 0 0 0.2rem rgba(114, 198, 187, 0.25);
+}
+
+/* 
+   Section Divider
+*/
+#dynamicModal hr {
+  border-top: 1px dashed var(--secondary-border);
+}
+
+/* 
+   Upload Buttons
+*/
+#dynamicModal label.btn-outline-secondary {
+  border-radius: 12px;
+  border: 1px dashed var(--secondary-border);
+  background-color: #fff;
+  font-size: 0.85rem;
+  color: var(--paragraph-color);
+  transition: all 0.3s ease;
+}
+
+#dynamicModal label.btn-outline-secondary:hover {
+  background-color: var(--button-muted-color);
+  border-color: var(--active-border);
+  color: var(--section-heading-color);
+}
+
+/* 
+   Submit Button
+*/
+#dynamicModal .btn-teal {
+  background: linear-gradient(
+    135deg,
+    var(--secondary-color),
+    var(--section-heading-color)
+  );
+  border-radius: 30px;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+}
+
+#dynamicModal .btn-teal:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 15px rgba(44, 176, 163, 0.35);
+}
+
+/* 
+   Close Button
+*/
+#dynamicModal .btn-close {
+  opacity: 0.8;
+  position: absolute;
+  left:10px;
+}
+
+#dynamicModal .btn-close:hover {
+  opacity: 1;
+}
+
+/* 
+   Small Screens
+*/
+@media (max-width: 576px) {
+  #dynamicModal .modal-dialog {
+    margin: 10px;
+  }
+
+  #dynamicModal .modal-title {
+    font-size: 1.1rem;
+  }
+}

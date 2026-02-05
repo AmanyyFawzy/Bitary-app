@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>my messages</title>
+    <link rel="stylesheet" href="/css/my-messages.css">
+</head>
+<body>
+    <div class="container py-5 animate__animated animate__fadeIn">
+    <div class="d-flex justify-content-between align-items-center mb-4 flex-row-reverse">
+        <button onclick="route('profile-layout.html')" class="btn btn-sm go-back rounded-pill px-3 fw-medium">
+          عودة  <i class="fas fa-arrow-left ms-1"></i>
+        </button>
+        <h3 class="text-center mb-0">سجل رسائلي</h3>
+    </div>
+
+    <div id="messages-container" class="row">
+        <div class="col-12 text-center py-5">
+            <div class="spinner-border load-style" role="status"></div>
+            <p class="mt-2 load-style">جاري تحميل رسائلك...</p>
+        </div>
+    </div>
+    
+</div>
+</body>
+</html>

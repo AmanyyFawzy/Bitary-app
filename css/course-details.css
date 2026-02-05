@@ -1,0 +1,167 @@
+.course-details-page {
+  font-family: var(--font-primary);
+}
+
+.section-title {
+  color: var(--section-heading-color);
+  font-size: 1.8rem;
+  font-weight: 800;
+  margin-bottom: 2rem;
+  position: relative;
+  display: inline-block;
+}
+.go-back {
+  border: 0.8px solid var(--primary-color) !important;
+}
+.section-title {
+  position: relative;
+  padding-right: 20px;
+  color: #333;
+  font-weight: 700;
+}
+
+.section-title::before {
+  content: "";
+  position: absolute;
+  right: 0;
+  top: 10%;
+  height: 80%;
+  width: 6px;
+  background-color: var(--primary-color);
+  border-radius: 10px;
+}
+.hero-card {
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.hero-card {
+  height: auto !important;
+}
+
+/* جعل الصورة تأخذ ارتفاع محتواها فقط */
+.course-detail-image {
+  width: 100%;
+  height: 100%;
+  max-height: 500px !important;
+  object-fit: cover;
+  border-radius: 0.375rem 0 0 0.375rem;
+}
+
+/* على الشاشات الصغيرة */
+@media (max-width: 768px) {
+  .hero-card .row.display-video {
+    flex-direction: column-reverse;
+  }
+
+  .course-detail-image {
+    display: none;
+  }
+}
+
+/* تأكد أن الصورة لا تتمدد */
+.image-container {
+  height: 100%;
+}
+
+.content-height {
+  min-height: auto;
+}
+.stat-item {
+  padding: 15px 10px;
+  font-weight: 600;
+  color: var(--text-dark);
+}
+
+.btn-enroll-free {
+  background-color: var(--secondary-color);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-weight: 700;
+  transition: all 0.3s ease;
+}
+
+.btn-enroll-paid {
+  background-color: var(--primary-color);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-weight: 700;
+  transition: all 0.3s ease;
+}
+
+.btn-enroll-paid:hover,
+.btn-enroll-free:hover,
+.btn-register:hover,
+.btn-watch-course:hover {
+  background-color: var(--secondary-color);
+  color: #fff !important;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 122, 110, 0.3);
+}
+
+.btn-register {
+  background-color: var(--secondary-color);
+  color: white;
+  border: none;
+  transition: all 0.3s ease;
+}
+.btn-watch-course {
+  color: var(--primary-color);
+  border: 1.5px solid var(--secondary-color);
+  transition: all 0.3s;
+}
+.free-text {
+  color: var(--secondary-color);
+  font-size: 1.8rem;
+}
+
+.module-item {
+  transition: all 0.3s ease;
+}
+
+.module-item:hover {
+  border-color: var(--active-border) !important;
+  transform: translateX(-5px);
+  box-shadow: 0 4px 8px rgba(111, 165, 158, 0.1);
+}
+
+.form-control:focus {
+  border-color: var(--active-border);
+  box-shadow: 0 0 0 0.25rem rgba(111, 165, 158, 0.25);
+}
+
+.play-button {
+  transition: all 0.3s ease;
+}
+
+/* Stats */
+.stats-row {
+  gap: 1px;
+}
+
+.stat-item {
+  min-width: 0;
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  gap: 4px;
+}
+
+.stat-item i {
+  font-size: 16px;
+  color: var(--section-heading-color) !important;
+}
+
+.stat-item span {
+  color: var(--section-heading-color);
+  font-size: 15px;
+  font-weight: 700 !important;
+  white-space: nowrap;
+}
+
+.text-color {
+  color: var(--primary-color) !important;
+}

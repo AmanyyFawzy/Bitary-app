@@ -1,0 +1,40 @@
+:root {
+  /* ===== Brand Colors ===== */
+  --primary-color: #6FA59E;
+  --secondary-color: #007A6E;
+  --section-heading-color: #006055;
+
+  /* ===== Text Colors ===== */
+  --text-dark: #101818;
+  --text-light: #FFFFFF;
+  --paragraph-color: #5E8D88;
+  --footer-heading-color: #101818E5;
+  --footer-subtext-color: #5E8D88CC;
+  --input-placeholder: #757575;
+  --list-item-color: #CECECE;
+  --description-paragraph:#9F9F9F;
+  /* ===== Borders ===== */
+  --primary-border: #C2C2C2;
+  --secondary-border: #DAE7E5;
+  --active-border: #72C6BB;
+  --bg-section:#F7FAF9;
+  /* ===== UI Elements ===== */
+  --stars-color: #FD9A00;
+  --button-muted-color: #F0F5F4;
+  --button-opened-bg: #D0FAE5;
+  --button-closed-bg: #FFE4E6;
+
+  /* ===== Status / Labels ===== */
+  --youtube-btn: #FF0000;
+  --spotify-btn:#1DB954;
+  --btn-cooler-bg: #CEFAFE;
+  --btn-cooler-text: #007595;
+  --btn-recommended-bg: #FEF3C6;
+  --btn-recommended-text: #BB4D00;
+
+  /* ===== Fonts ===== */
+  --font-primary: "Cairo", sans-serif;         
+  --font-secondary: "Tajawal", sans-serif;     
+  --font-ui: "Noto Sans Arabic", sans-serif;
+  --font-accent: "Amiri", serif;
+}

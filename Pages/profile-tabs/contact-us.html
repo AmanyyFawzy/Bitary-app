@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="../../css/profile-pages.css" />
+    <script src="/js/load-components.js" defer></script>
+  </head>
+  <body>
+    <div class="animate__animated animate__fadeIn">
+      <h3 class="section-title text-end mb-4">تواصل معنا</h3>
+
+      <div class="contact-form px-2">
+        <!--name inp-->
+        <div class="mb-3 text-end">
+          <label class="form-label fw-medium mb-2">الاسم</label>
+          <input
+            type="text"
+            class="form-control border-0"
+            placeholder="ادخل اسمك هنا"
+            id="contactName" />
+        </div>
+
+        <!--email inp-->
+        <div class="mb-3 text-end">
+          <label class="form-label fw-medium mb-2">البريد الالكتروني</label>
+          <input
+            type="email"
+            class="form-control border-0"
+            placeholder="ادخل بريدك الالكتروني"
+            id="contactEmail" />
+        </div>
+
+        <!--message inp-->
+        <div class="mb-3 text-end">
+          <label class="form-label fw-medium mb-2">الرسالة</label>
+          <textarea
+            class="form-control border-0"
+            rows="5"
+            placeholder="اكتب رسالتك هنا"
+            id="contactMessage"></textarea>
+        </div>
+
+        <!--btn send-->
+        <button
+          class="btn w-100 py-3 mt-4 border-0 rounded-4 text-light fw-semibold done">
+          ارسال
+        </button>
+        <hr class="my-5" />
+        <div class="text-center mt-3">
+          <button
+            onclick="route('all-messages.html')"
+            class="btn btn-load-style load-style fw-medium border-0 rounded-4 px-4 py-2 shadow-sm">
+            <i class="fas fa-history me-2"></i>
+            عرض سجل الرسائل السابقة
+          </button>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>

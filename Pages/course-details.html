@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Course Details</title>
+    <script src="/js/learning.js" defer></script>
+    <link rel="stylesheet" href="/css/course-details.css" />
+  </head>
+  <body>
+    <div class="container py-5 text-end" id="course-details-container">
+      <button
+        id="main-content"
+        class="btn btn-sm border mt-3 rounded-pill fw-medium go-back text-color fs-6 px-2 py-1"
+        onclick="route('learning.html')">
+        <i class="fas fa-chevron-right"></i> العودة للكورسات
+      </button>
+      <div class="card border-0 p-4">
+        <div id="course-content">
+          <p class="text-center">جاري تحميل البيانات...</p>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
